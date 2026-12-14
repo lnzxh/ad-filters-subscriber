@@ -1,5 +1,5 @@
 [ADFS Adblock List]
 ! Title: regex.txt
-! Last Modified: 2026-12-13 20:32:27
+! Last Modified: 2026-12-14 14:11:53
 ! Homepage: https://github.com/fordes123/ad-filters-subscriber/
 
