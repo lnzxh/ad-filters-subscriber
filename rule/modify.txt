@@ -1,5 +1,5 @@
 [ADFS Adblock List]
 ! Title: modify.txt
-! Last Modified: 2026-12-19 04:24:12
+! Last Modified: 2026-12-19 12:32:04
 ! Homepage: https://github.com/fordes123/ad-filters-subscriber/
 
