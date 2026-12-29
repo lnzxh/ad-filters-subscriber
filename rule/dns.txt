@@ -1,5 +1,5 @@
 [ADFS Adblock List]
 ! Title: dns.txt
-! Last Modified: 2026-12-29 02:45:47
+! Last Modified: 2026-12-29 14:32:35
 ! Homepage: https://github.com/fordes123/ad-filters-subscriber/
 
